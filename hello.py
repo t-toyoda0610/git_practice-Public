@@ -1,1 +1,2 @@
-print("hello Git!")
+name = "田中"
+print(f"こんにちは、{name}さん！")
